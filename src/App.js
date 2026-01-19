@@ -11,11 +11,11 @@ function App() {
       <div className="content-wrapper">
         <div className="content">
           <div className="posts">
-            <Post />
-            <Post />
-            <Post />
-            <Post />
-            <Post />
+            <Post title="Post Title 1" body="This is the body of post 1."/>
+            <Post title="Post Title 2" body="This is the body of post 2."/>
+            <Post title="Post Title 3" body="This is the body of post 3."/>
+            <Post title="Post Title 4" body="This is the body of post 4."/>
+            <Post title="Post Title 5" body="This is the body of post 5."/>
           </div>
 
           <TagList />

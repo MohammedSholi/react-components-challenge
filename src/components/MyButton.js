@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-export default function MyButton() {
+export default function MyButton({ children }) {
   const [hover, setHover] = useState(false);
 
   const buttonStyle = {
@@ -18,7 +18,7 @@ export default function MyButton() {
       onMouseEnter={() => setHover(true)}
       onMouseLeave={() => setHover(false)}
     >
-      Tag Button
+      {children}
     </button>
   );
 }

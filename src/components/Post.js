@@ -1,4 +1,4 @@
-export default function Post() {
+export default function Post({ title, body }) {
   const postStyle = {
     border: "5px solid #017575",
     padding: "15px",
@@ -10,9 +10,9 @@ export default function Post() {
   };
   return (
     <div style={postStyle}>
-      <h3 style={centerText}>This is the post Title</h3>
+      <h3 style={centerText}>{title}</h3>
       <hr />
-      <p style={centerText}>This is the post body</p>
+      <p style={centerText}>{body}</p>
     </div>
   );
 }

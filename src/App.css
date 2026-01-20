@@ -37,7 +37,6 @@
   }
 }
 
-
 .content-wrapper {
   display: flex;
   justify-content: center; /* CENTER everything */
@@ -45,9 +44,9 @@
 
 .content {
   display: flex;
-  gap: 20px;               /* CONTROL space between post & tag */
+  gap: 20px; /* CONTROL space between post & tag */
   width: 100%;
-  max-width: 1100px;       /* 👈 THIS is the key */
+  max-width: 1200px;
   padding: 20px;
   align-items: flex-start;
 }
